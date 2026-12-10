@@ -1,0 +1,20 @@
+
+# Compiled Java files
+bin/
+target/
+*.class
+
+# JAR files
+*.jar
+
+# Eclipse / STS files
+.settings/
+.project
+.classpath
+
+# Logs
+*.log
+
+# Credentials and environment files
+.env
+config.properties

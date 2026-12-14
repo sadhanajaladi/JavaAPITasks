@@ -1,0 +1,9 @@
+PRESCRIPTION DETAILS
+
+Patient ID: PT-10001
+Patient Name: Test Patient
+Medication: Paracetamol
+Dosage: 500 mg
+Treating Doctor: Dr. Test
+
+This is a sample prescription document created for FileNet Java API testing.

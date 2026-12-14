@@ -1,0 +1,8 @@
+PRESCRIPTION TRAINING DOCUMENT
+
+Patient ID: PT-10001
+Patient Name: Test Patient
+Medication: Paracetamol
+Dosage: 500 mg
+
+This is updated sample content for FileNet Task 3.
